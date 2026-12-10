@@ -60,12 +60,21 @@
 
 ---
 
+## 📝 Articles（Qiita）
+
+開発中に出会った技術課題を、再現・検証の過程と設計判断まで含めて記事にしています。
+
+- [Rails 8 + Devise でユーザー名重複時に 500 エラーが発生する仕組みと、create からビュー表示までの流れ](https://qiita.com/310tea/items/9d8bb69d5d28c749779c)（2026-12）
+
+<a href="https://qiita.com/310tea"><img src="https://img.shields.io/badge/Qiita-310tea-55C500?style=flat-square&logo=qiita&logoColor=white"/></a>
+
+---
+
 ## Other Works
 
 | Work | Description | Tech | Links |
 | --- | --- | --- | --- |
 | 🏃 FitStart<br><img src="https://raw.githubusercontent.com/3106ksk/fittrack-app/main/frontend/public/og-image-fitstart.png" width="200" alt="FitStart"/> | 運動記録と健康指標に基づくスコアを可視化し、運動の振り返りと継続を支援するフィットネスアプリ（2025年1月〜11月・開発終了） | React / Vite / Node.js・Express / PostgreSQL | [App](https://fitstart-frontend.vercel.app/login) ・ [Repo](https://github.com/3106ksk/fittrack-app) |
-| ✍️ Qiita | RUNTEQ で学んだ Ruby の基礎や、開発中の技術課題と解決の過程を発信 | Ruby / Rails | [Profile](https://qiita.com/310tea) |
 
 ---
 
