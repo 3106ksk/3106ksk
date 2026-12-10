@@ -65,6 +65,9 @@
 開発中に出会った技術課題を、再現・検証の過程と設計判断まで含めて記事にしています。
 
 - [Rails 8 + Devise でユーザー名重複時に 500 エラーが発生する仕組みと、create からビュー表示までの流れ](https://qiita.com/310tea/items/9d8bb69d5d28c749779c)（2026-12）
+- [【Rails8】Rails8標準のSolid Trifecta思想でRenderデプロイしたら cable database エラーが出た話と対処方法](https://qiita.com/310tea/items/a4ec45a5a685b6af1ea3)（2026-05）
+- [Rubyのクラス、インスタンス、メソッドについて理解のために解説してみた](https://qiita.com/310tea/items/19f6d8645b200556c046)（2025-12）
+- [【解決済み】Strava OAuth認証で"redirect_uri invalid"エラーが出た時の対処法とENV設定の落とし穴](https://qiita.com/310tea/items/3be0a8d2ff82a2c7df25)（2025-09）
 
 <a href="https://qiita.com/310tea"><img src="https://img.shields.io/badge/Qiita-310tea-55C500?style=flat-square&logo=qiita&logoColor=white"/></a>
 
