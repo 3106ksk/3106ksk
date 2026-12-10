@@ -62,7 +62,7 @@
 
 ## 📝 Articles（Qiita）
 
-開発中に出会った技術課題を、再現・検証の過程と設計判断まで含めて記事にしています。
+開発中の技術課題の解決過程や、学んだ内容の解説を記事にしています。
 
 - [Rails 8 + Devise でユーザー名重複時に 500 エラーが発生する仕組みと、create からビュー表示までの流れ](https://qiita.com/310tea/items/9d8bb69d5d28c749779c)（2026-12）
 - [【Rails8】Rails8標準のSolid Trifecta思想でRenderデプロイしたら cable database エラーが出た話と対処方法](https://qiita.com/310tea/items/a4ec45a5a685b6af1ea3)（2026-05）
